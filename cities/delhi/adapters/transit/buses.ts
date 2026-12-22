@@ -2,9 +2,6 @@ import { gtfsRoutes, vehiclePositions, type GtfsRoute } from '@twinfile/feeds';
 import { defineAdapter } from '../../../../server/src/core/adapter.ts';
 import { inBounds, type Entity } from '../../../../shared/model.ts';
 
-const VEHICLES = 'https://dts-backend.transportstack.in/api/dataset/otd/get-file?agency=delhi-buses&category=realtime_gtfs&filename=VehiclePositions.pb';
-const GTFS = 'https://dts-backend.transportstack.in/api/dataset/otd/download-file?agency=delhi-buses&category=static_gtfs&filename=delhi_buses_static_gtfs_v1.zip';
-
 /** DTC and cluster buses. Delhi Transport Stack requires an API key, so the feed stays dormant until TSTACK_API_KEY is set. */
 export default defineAdapter({
   id: 'dtc-buses',
@@ -14,10 +11,10 @@ export default defineAdapter({
   async poll(ctx) {
     const key = ctx.secret('TSTACK_API_KEY'); if (!key) throw new Error('TSTACK_API_KEY is missing');
     const headers = { 'x-api-key': key };
-    const d = await vehiclePositions({ url: VEHICLES, timeoutMs: 12e3, headers }), now = Date.now();
+    const d = await vehiclePositions({ agency: 'delhiBuses', timeoutMs: 12e3, headers }), now = Date.now();
     let routes = ctx.cacheGet<{ at: number; r: Record<string, GtfsRoute> }>('routes');
     if (!routes || now - routes.at > 24 * 3600e3) {
-      const r = await gtfsRoutes({ url: GTFS, timeoutMs: 60e3, headers }).catch(() => undefined);
+      const r = await gtfsRoutes({ agency: 'delhiBuses', timeoutMs: 60e3, headers }).catch(() => undefined);
       routes = r ? { at: now, r } : { at: now - 23 * 3600e3, r: routes?.r ?? {} };
       ctx.cacheSet('routes', routes, 24 * 3600e3);
     }
