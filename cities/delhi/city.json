@@ -1,0 +1,91 @@
+{
+  "v": 1,
+  "id": "delhi",
+  "name": "Delhi",
+  "title": "Living Delhi",
+  "region": "India Gate, Old Delhi and the Yamuna",
+  "description": "A miniature Delhi that runs on the real city's live data, from India Gate to the Yamuna.",
+  "tz": "Asia/Kolkata",
+  "center": { "lat": 28.6129, "lon": 77.2295 },
+  "bounds": { "south": 28.46, "west": 77.05, "north": 28.76, "east": 77.40 },
+  "sea": [28.52, 77.22, 28.72, 77.32],
+  "air": { "lat": 28.56, "lon": 77.10, "nm": 40 },
+  "airport": {
+    "icao": "VIDP",
+    "iata": "DEL",
+    "name": "Indira Gandhi International",
+    "lat": 28.5556,
+    "lon": 77.0952,
+    "groundM": 237,
+    "geoidM": -52.39,
+    "runways": [
+      ["09", 28.570499, 77.087997, "27", 28.569799, 77.116997],
+      ["10", 28.5672, 77.084801, "28", 28.5585, 77.122498],
+      ["11L", 28.550125, 77.068176, "29R", 28.540747, 77.111877],
+      ["11R", 28.547171, 77.065491, "29L", 28.537729, 77.109528]
+    ]
+  },
+  "feeds": {
+    "weather": {
+      "station": "VIDP",
+      "airSource": "CAMS model concentrations via Open-Meteo",
+      "radar": { "west": 76.80, "south": 28.20, "east": 77.70, "north": 29.00 }
+    },
+    "space": { "auroraKp": 8 },
+    "holidays": { "country": "IN" },
+    "internet": {
+      "ioda": { "entityType": "country", "entityCode": "IN", "name": "India" },
+      "cloudflare": { "location": "IN", "match": "Delhi|New Delhi|India" }
+    }
+  },
+  "units": "metric",
+  "seasons": "evergreen",
+  "view": {
+    "open": { "x": 40, "z": 80, "dist": 5200, "az": 22, "tilt": 28 },
+    "openPhone": { "x": 40, "z": 160, "dist": 6800, "az": 22, "tilt": 32 }
+  },
+  "places": [
+    ["India Gate", { "x": 0, "z": 0, "dist": 2600, "az": 20, "tilt": 32 }],
+    ["Whole city", { "x": -1800, "z": 400, "dist": 34000, "az": 10, "tilt": 48 }],
+    ["Kartavya Path", { "x": -2003, "z": -122, "dist": 2400, "az": 80, "tilt": 28 }],
+    ["Connaught Place", { "x": -1251, "z": -2071, "dist": 2200, "az": 200, "tilt": 30 }],
+    ["Rashtrapati Bhavan", { "x": -2942, "z": -156, "dist": 2400, "az": 90, "tilt": 28 }],
+    ["Red Fort", { "x": 1124, "z": -4820, "dist": 2200, "az": 200, "tilt": 28 }],
+    ["Jama Masjid", { "x": 381, "z": -4208, "dist": 1800, "az": 190, "tilt": 28 }],
+    ["Humayun's Tomb", { "x": 2072, "z": 2182, "dist": 2200, "az": 40, "tilt": 28 }],
+    ["Lotus Temple", { "x": 2863, "z": 6612, "dist": 2200, "az": 20, "tilt": 28 }],
+    ["Qutub Minar", { "x": -4300, "z": 9841, "dist": 2400, "az": 10, "tilt": 28 }],
+    ["Akshardham", { "x": 4671, "z": 22, "dist": 2400, "az": 250, "tilt": 28 }],
+    ["DEL", { "x": -12655, "z": 6312, "dist": 5600, "az": 280, "tilt": 32 }]
+  ],
+  "labels": {
+    "water": [
+      ["Yamuna", 1800, -4200, 22]
+    ]
+  },
+  "text": {
+    "bikeshare": "SmartBike",
+    "layers": { "bikes": "SmartBike docks" },
+    "picture": "India Gate, Rajpath and the Yamuna as a 3D miniature",
+    "searchHint": "Try “India Gate”, “Red Fort”, “Qutub Minar” or “DEL”.",
+    "more": [
+      "Click a DTC bus or a landmark to see where it is and what it is doing. Live buses appear when a Delhi Transport Stack key is set.",
+      "The Yamuna is drawn from the map. A public live gauge at the Old Railway Bridge is not wired here.",
+      "Aircraft around Indira Gandhi International come from the worldwide feeds, clipped to this city.",
+      "Delhi Metro lines can be baked from static GTFS when a public zip is available. Live metro positions are not published."
+    ],
+    "buildingCore": "Footprint and height: OpenStreetMap and Overture Maps",
+    "buildingRest": "Footprint: OpenStreetMap and Overture. Height from mapped values or estimated from the kind of building",
+    "form": "City form is open map and elevation data; colors, windows and trees are stylized.",
+    "credits": [
+      "City form: ", ["OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"],
+      ", Overture Maps Foundation, Terrain Tiles. Transit: ", ["Delhi Transport Stack", "https://delhi.transportstack.in/"],
+      ". Aircraft: ", ["adsb.fi", "https://adsb.fi/"], " and ",
+      ["adsb.lol", "https://adsb.lol/"], " (ODbL). Weather: aviationweather.gov, ", ["Open-Meteo", "https://open-meteo.com/"],
+      " (CC BY 4.0). Science: ",
+      ["iNaturalist", "https://www.inaturalist.org/"], ", CelesTrak, NASA FIRMS, Safecast, NOAA SWPC. Holidays: Government of India gazetted list. "
+    ],
+    "standing": "An independent experiment. Not affiliated with or endorsed by the Government of NCT of Delhi, DTC, DMRC or any data provider. Not for navigation, safety or travel decisions."
+  },
+  "repo": "https://github.com/twinfile/living-delhi"
+}
