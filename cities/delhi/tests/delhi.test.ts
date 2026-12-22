@@ -16,7 +16,7 @@ describe('feeds', () => {
   it('does not load Boston, Dubai or Inglewood feed ids', async () => {
     const ids = (await loadAdapters()).map((a) => a.id);
     expect(ids.filter((id) => /boston|mbta|bluebikes|logan|kbos|dubai|careem|inglewood|culvercity|metro-bikes|caltrans/i.test(id))).toEqual([]);
-    expect(ids).toEqual(expect.arrayContaining(['weather-now', 'weather-forecast', 'air-quality', 'radar', 'nws-alerts', 'dtc-buses', 'safecast', 'firms-fires', 'space-weather', 'us-holidays', 'venues']));
+    expect(ids).toEqual(expect.arrayContaining(['weather-now', 'weather-forecast', 'air-quality', 'radar', 'nws-alerts', 'dtc-buses', 'safecast', 'safecast-air', 'firms-fires', 'space-weather', 'us-holidays', 'venues']));
   });
   it('keeps DTC buses waiting for a Transport Stack key, and metro live vehicles off', async () => {
     const ad = await loadAdapters(), reg = loadRegistry();
