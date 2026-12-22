@@ -32,7 +32,11 @@
       "radar": { "west": 76.80, "south": 28.20, "east": 77.70, "north": 29.00 }
     },
     "space": { "auroraKp": 8 },
-    "holidays": { "country": "IN" }
+    "holidays": { "country": "IN" },
+    "internet": {
+      "ioda": { "entityType": "country", "entityCode": "IN", "name": "India" },
+      "cloudflare": { "location": "IN", "match": "Delhi|New Delhi|India" }
+    }
   },
   "units": "metric",
   "seasons": "evergreen",
