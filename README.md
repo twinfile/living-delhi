@@ -6,6 +6,15 @@ Part of [Living World](https://world.pja.fyi), a globe of places other people ha
 
 **Build your own city:** [Start a city](docs/NEW_CITY.md). One folder holds the place; the worldwide bake builds its map from open data.
 
+![India Gate, Rajpath and the Yamuna as a 3D miniature](docs/media/skyline.jpg)
+
+| | |
+|---|---|
+| ![Central Delhi after dark](docs/media/night.jpg) | ![Indira Gandhi International Airport](docs/media/del.jpg) |
+| ![India Gate and Kartavya Path](docs/media/india-gate.jpg) | ![Fog preview over central Delhi](docs/media/fog.jpg) |
+| ![Qutub Minar in south Delhi](docs/media/qutub.jpg) | ![Connaught Place](docs/media/connaught.jpg) |
+| ![Greater Delhi from the airport to the Yamuna](docs/media/whole.jpg) | ![The Yamuna along the east of the city](docs/media/yamuna.jpg) |
+
 ## What it does
 
 - **A real place.** Buildings, streets, rail, India Gate, Old Delhi, the Yamuna, Qutub Minar and DEL come from OpenStreetMap, Overture Maps and open elevation tiles, baked for Delhi from the airport to the river.

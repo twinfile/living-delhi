@@ -1,13 +1,37 @@
 {
   "osm": "https://download.geofabrik.de/asia/india/northern-zone-latest.osm.pbf",
-  "maxHeight": 180,
   "gtfs": [],
+  "maxHeight": 180,
   "landmarks": [
-    ["India Gate", "structure", 9],
-    ["Red Fort|Lal Qila", "stone", 1],
-    ["Qutub Minar|Qutb Minar|Qutab Minar", "stone", 3],
-    ["Lotus Temple", "modern", 9],
-    ["Humayun.?s Tomb", "stone", 1],
-    ["Jama Masjid", "stone", 3]
+    [
+      "India Gate",
+      "structure",
+      9
+    ],
+    [
+      "Red Fort|Lal Qila",
+      "stone",
+      1
+    ],
+    [
+      "Qutub Minar|Qutb Minar|Qutab Minar",
+      "stone",
+      3
+    ],
+    [
+      "Lotus Temple",
+      "modern",
+      9
+    ],
+    [
+      "Humayun.?s Tomb",
+      "stone",
+      1
+    ],
+    [
+      "Jama Masjid",
+      "stone",
+      3
+    ]
   ]
 }
